@@ -1,0 +1,50 @@
+part of 'app_pages.dart';
+
+/// Centralised route names. Use with `Get.toNamed(Routes.dashboard)`.
+abstract class Routes {
+  Routes._();
+  static const splash = '/';
+  static const onboarding = '/onboarding';
+  static const login = '/login';
+  static const register = '/register';
+  static const verifyOtp = '/verify-otp';
+  static const platformSettings = '/platform-settings';
+  static const dashboard = '/dashboard';
+  static const pos = '/pos';
+  static const products = '/products';
+  static const categories = '/products/categories';
+  static const stockLevels = '/inventory/stock';
+  static const stockMovements = '/inventory/movements';
+  static const stockAdjustments = '/inventory/adjustments';
+  static const lowStock = '/inventory/low-stock';
+  static const customers = '/customers';
+  static const staff = '/staff';
+  static const suppliers = '/suppliers';
+  static const purchases = '/purchases';
+  static const approvalChain = '/settings/approvals';
+  static const sales = '/sales';
+  static const invoices = '/sales/invoices';
+  static const returns = '/sales/returns';
+  static const settings = '/settings';
+  static const storeSettings = '/settings/store';
+  static const taxSettings = '/settings/tax';
+  static const receiptSettings = '/settings/receipt';
+  static const notificationSettings = '/settings/notifications';
+  static const printers = '/printers';
+  static const profile = '/profile';
+  static const notifications = '/notifications';
+  static const companies = '/admin/companies';
+  static const shopsAdmin = '/admin/shops';
+  static const myShops = '/shops';
+  static const chartOfAccounts = '/finance/accounts';
+  static const expenses = '/finance/expenses';
+  static const openingBalances = '/finance/opening';
+  static const generalJournal = '/finance/journal';
+  static const financialStatements = '/finance/statements';
+  static const advancedSalesReport = '/reports/advanced';
+  static const salesReport = '/reports/sales';
+  static const inventoryReport = '/reports/inventory';
+  static const profitLoss = '/reports/profit';
+  static const customerAnalytics = '/reports/customers';
+  static const comingSoon = '/coming-soon';
+}

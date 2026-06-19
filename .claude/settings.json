@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e ' *)",
+      "Read(//admin/**)",
+      "Read(//backend/**)",
+      "Bash(grep -v \"^\\\\s*#\\\\|^$\" analysis_options.yaml)",
+      "Bash(magick -size 1024x1024 xc:none -font /usr/share/fonts/liberation-sans-fonts/LiberationSans-Bold.ttf -fill white -gravity center -pointsize 300 -kerning -14 -annotate +0-10 SB -define png:color-type=6 PNG32:assets/icon/app_icon_foreground.png)",
+      "Bash(magick assets/icon/app_icon.png -define png:color-type=6 PNG32:assets/icon/app_icon.png)",
+      "Bash(identify -verbose assets/icon/app_icon.png)",
+      "Bash(identify assets/icon/app_icon_foreground.png)",
+      "Bash(magick -size 1024x1024 'gradient:#5b54e8-#4f46e5' -font /usr/share/fonts/liberation-sans-fonts/LiberationSans-Bold.ttf -fill white -gravity center -pointsize 470 -kerning -20 -annotate +0-12 SB -background '#4f46e5' -alpha remove -alpha off PNG24:assets/icon/app_icon.png)",
+      "Bash(magick -size 1024x1024 xc:none -font /usr/share/fonts/liberation-sans-fonts/LiberationSans-Bold.ttf -fill white -gravity center -pointsize 300 -kerning -14 -annotate +0-12 SB PNG32:assets/icon/app_icon_foreground.png)",
+      "Bash(identify assets/icon/app_icon.png assets/icon/app_icon_foreground.png)",
+      "Bash(dart run *)",
+      "Bash(.venv/bin/python -c \"import firebase_admin; print\\('firebase_admin', firebase_admin.__version__\\)\")",
+      "Bash(mkdir -p apps/notifications/migrations)",
+      "Bash(touch apps/notifications/__init__.py apps/notifications/migrations/__init__.py)",
+      "Bash(.venv/bin/python manage.py makemigrations notifications)",
+      "Bash(.venv/bin/python manage.py migrate notifications)",
+      "Bash(.venv/bin/python manage.py check)",
+      "Bash(cd /run/media/herbethnorasco/Internal/MOT/StockBirch/stockbirch *)",
+      "Read(//home/herbethnorasco/.pub-cache/**)"
+    ],
+    "additionalDirectories": [
+      "/run/media/herbethnorasco/Internal/MOT/StockBirch/backend/apps/notifications",
+      "/run/media/herbethnorasco/Internal/MOT/StockBirch/backend/config"
+    ]
+  }
+}

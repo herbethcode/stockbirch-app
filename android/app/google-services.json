@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "636814091455",
+    "project_id": "stockbirch-5aacc",
+    "storage_bucket": "stockbirch-5aacc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:636814091455:android:d88ac4f23e83485d99120a",
+        "android_client_info": {
+          "package_name": "co.paygala.stockbirch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiXIajqbmCDcSlAlnrcoW-yBTOQRkA4Dg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
